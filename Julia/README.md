@@ -245,3 +245,22 @@ gaps, marked `___`. Part 3 takes a few seconds per cell.
 **Packages.** One new entry in `Project.toml`: `Distributions`, which is
 already installed as a part of `QuantEcon`. `LinearAlgebra`, `SparseArrays`,
 and `Statistics` ship with Julia. Run the first cell once after pulling.
+
+## Week 11: the Krusell and Smith algorithm
+
+**In class, Thursday, 19.11.2026, 10:15 to 11:45.**
+`Week_11/krusell_smith.ipynb` has five parts. Part 1 sets up the economy of
+Krusell and Smith (1998), with the joint chain of the aggregate state and
+employment in `gri.P[z, e, zp, ep]`, and solves its representative agent
+version globally: `egm_step_ra` and `solve_ra` on a grid for `(K, Z)`,
+`simulate_ra`, and `fit_law_of_motion`. Part 2 solves the household given a
+law of motion `B`: `egm_step` and `solve_household` of week 7 with a
+four-dimensional policy `C[i, e, k, z]`. Part 3 simulates the histogram along
+one path of the aggregate state: `lottery`, `forward` (a loop over the cells
+instead of a stored matrix), and `simulate`. Part 4 is the loop,
+`solve_krusell_smith`. Part 5 tests the law of motion (`dynamic_forecast`) and
+looks at the slope of the savings policy. Eight gaps, marked `___`. The loop of part 4
+takes a few seconds.
+
+**Packages.** Nothing new: `Printf` and `Statistics` ship with Julia, `Plots`
+is in the environment. Run the first cell once after pulling.

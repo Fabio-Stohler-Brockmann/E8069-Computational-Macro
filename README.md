@@ -174,6 +174,7 @@ E8069-Computational-Macro/
 │   ├── Week_8/          profiling_and_equilibrium.ipynb (in class, no gaps)
 │   ├── Week_9/          perturbation_and_klein.ipynb (in class, with gaps)
 │   ├── Week_10/         reiter_method.ipynb (in class, with gaps)
+│   ├── Week_11/         krusell_smith.ipynb (in class, with gaps)
 │   └── PS_1/            ps1_solution.ipynb: example solution to the coding part of problem set 1
 ├── Python/              Python track: environment (environment.yml) and one folder per week
 │   ├── README.md
@@ -185,6 +186,7 @@ E8069-Computational-Macro/
 │   ├── Week_8/          profiling_and_equilibrium.ipynb (in class, no gaps)
 │   ├── Week_9/          perturbation_and_klein.ipynb (in class, with gaps)
 │   ├── Week_10/         reiter_method.ipynb (in class, with gaps)
+│   ├── Week_11/         krusell_smith.ipynb (in class, with gaps)
 │   └── PS_1/            ps1_solution.ipynb: example solution to the coding part of problem set 1
 └── projects/            information on the final project (later in the semester)
 ```
@@ -222,6 +224,10 @@ On **Thursday, 05.11.2026, 10:15 to 11:45** we fill in `Week_9/perturbation_and_
 ## Week 10
 
 On **Thursday, 12.11.2026, 10:15 to 11:45** we fill in `Week_10/reiter_method.ipynb` (Julia or Python track): the code behind the session 10 slides, Reiter's method by hand. The economy has households with CARA utility, persistent income risk, and a constant probability of death, and its aggregate version of five equations is exact. Part 1 solves that aggregate version with the code of week 9. Part 2 solves the steady state on the grid (the EGM on marginal values, Young's method with newborns, bisection on the interest rate) and compares the policy and the distribution with the analytical ones. Part 3 builds Reiter's system with the histogram and the marginal values as variables, 801 of them, linearizes it, and solves it with Klein. Part 4 compares the impulse responses with the aggregate version, part 5 with the same economy without income risk. Eight gaps, every part ends with a number from the slides to compare with. Nothing new to install. The solution notebook is posted after the session.
+
+## Week 11
+
+On **Thursday, 19.11.2026, 10:15 to 11:45** we fill in `Week_11/krusell_smith.ipynb` (Julia or Python track): the code behind the session 11 slides, the algorithm of Krusell and Smith (1998) on the simplest version of their economy. Part 1 solves the economy with a representative agent globally, with the endogenous grid method on a grid for capital and the aggregate state, simulates it, and fits a log-linear law of motion to the simulated capital stock. Part 2 solves the household of Krusell and Smith: the household of weeks 5 to 8 with aggregate capital and the aggregate state as two more state variables, given a perceived law of motion. Part 3 simulates the cross section with Young's method, period by period. Part 4 is the loop: solve, simulate, regress, and update the law of motion until it stops moving. Part 5 tests the law of motion and shows why the mean of the wealth distribution is enough to forecast prices. Eight gaps, every part ends with a number from the slides to compare with. Nothing new to install. The solution notebook is posted after the session.
 
 ## Problem sets and the final project
 
