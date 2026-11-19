@@ -262,5 +262,7 @@ instead of a stored matrix), and `simulate`. Part 4 is the loop,
 looks at the slope of the savings policy. Eight gaps, marked `___`. The loop of part 4
 takes a few seconds.
 
-**Packages.** Nothing new: `Printf` and `Statistics` ship with Julia, `Plots`
-is in the environment. Run the first cell once after pulling.
+**Packages.** One new entry in `Project.toml`: `GLM`, for the regression
+(`lm`). Run the first cell once after pulling, it installs the package.
+`Printf`, `Random`, and `Statistics` ship with Julia, `Plots` and
+`DataInterpolations` are in the environment.

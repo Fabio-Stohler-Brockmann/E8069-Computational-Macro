@@ -195,5 +195,5 @@ instead of a stored matrix), and `simulate`. Part 4 is the loop,
 looks at the slope of the savings policy. Eight gaps, marked `___`. The loop of part 4
 takes a few seconds.
 
-**Packages.** Nothing new: the notebook needs `numpy` and `matplotlib` only.
-Run the first cell once after pulling.
+**Packages.** Nothing new: the notebook needs `numpy`, `scipy`, and
+`matplotlib`. Run the first cell once after pulling.
