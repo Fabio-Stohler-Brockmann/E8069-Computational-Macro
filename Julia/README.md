@@ -266,3 +266,30 @@ takes a few seconds.
 (`lm`). Run the first cell once after pulling, it installs the package.
 `Printf`, `Random`, and `Statistics` ship with Julia, `Plots` and
 `DataInterpolations` are in the environment.
+
+## Week 12: neural networks, from a regression to the growth model
+
+**In class, Thursday, 26.11.2026.**
+`Week_12/neural_networks.ipynb` has five parts. Part 1 fits a regression with
+a neural network: `Dense(1 => 1)` is a linear regression, trained with
+`train!` and Flux's `Descent` and compared with `lm`, and
+`make_regression_network` adds a hidden layer. Part 2 writes the policy of
+the growth model of week 9 as a
+network (`make_network`, `policy`). Part 3 builds the loss of Maliar, Maliar
+and Winant (2021): `next_state`, `euler_residual`, and `loss_aio` with two
+independent shocks. Part 4 trains on a batch of simulated economies
+(`solve_growth_model`) and measures the Euler equation error with quadrature
+(`euler_error`), against the closed form with log utility and full
+depreciation. Part 5 solves the economy with `γ = 2` and `δ = 0.1` and
+compares the elasticities of the network policy with week 9. Eight gaps,
+marked `___`, and after each cell with gaps a test cell that checks your
+function on a small example. Each training run takes about ten seconds once
+the code is compiled, and a bar shows its progress.
+
+**Packages.** Two new entries in `Project.toml` that the notebook loads:
+`Flux`, for neural networks, and `ProgressMeter`, for the progress bar. A
+third entry, `KernelAbstractions`, only holds a package that Flux builds on at
+a version that compiles on Windows. Run the first cell once after pulling, it
+installs all of them. Do this before the session: installing and compiling
+takes several minutes. `GLM`, `Plots`, and
+`QuantEcon` are in the environment already.

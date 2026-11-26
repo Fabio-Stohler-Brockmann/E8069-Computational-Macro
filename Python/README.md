@@ -197,3 +197,29 @@ takes a few seconds.
 
 **Packages.** Nothing new: the notebook needs `numpy`, `scipy`, and
 `matplotlib`. Run the first cell once after pulling.
+
+## Week 12: neural networks, from a regression to the growth model
+
+**In class, Thursday, 26.11.2026.**
+`Week_12/neural_networks.ipynb` has five parts. Part 1 fits a regression with
+a neural network: `nn.Linear(1, 1)` is a linear regression, trained with
+`train` and `torch.optim.SGD` and compared with `linregress`, and
+`make_regression_network` adds a hidden layer. Part 2 writes the policy of
+the growth model of week 9 as a
+network (`make_network`, `policy`). Part 3 builds the loss of Maliar, Maliar
+and Winant (2021): `next_state`, `euler_residual`, and `loss_aio` with two
+independent shocks. Part 4 trains on a batch of simulated economies
+(`solve_growth_model`) and measures the Euler equation error with quadrature
+(`euler_error`), against the closed form with log utility and full
+depreciation. Part 5 solves the economy with `gamma = 2` and `delta = 0.1` and
+compares the elasticities of the network policy with week 9. Eight gaps,
+marked `___`, and after each cell with gaps a test cell that checks your
+function on a small example. Each training run takes between ten seconds and
+a minute, and a bar shows its progress.
+
+**New packages.** Week 12 adds PyTorch to the environment (`pytorch` in
+`environment.yml`, `torch` on pip) and `tqdm` for the progress bar. Either
+update the environment with `conda env update -f environment.yml` from this
+folder, or let the first cell of the notebook install them into the running
+kernel. Do this before the
+session, the download is about 200 MB on Windows and macOS.

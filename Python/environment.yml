@@ -7,5 +7,7 @@ dependencies:
   - matplotlib=3.10
   - scipy=1.15
   - quantecon>=0.7
+  - pytorch>=2.5
+  - tqdm
   - ipykernel
   - jupyter

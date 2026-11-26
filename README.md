@@ -175,6 +175,7 @@ E8069-Computational-Macro/
 │   ├── Week_9/          perturbation_and_klein.ipynb (in class, with gaps)
 │   ├── Week_10/         reiter_method.ipynb (in class, with gaps)
 │   ├── Week_11/         krusell_smith.ipynb (in class, with gaps)
+│   ├── Week_12/         neural_networks.ipynb (in class, with gaps)
 │   └── PS_1/            ps1_solution.ipynb: example solution to the coding part of problem set 1
 ├── Python/              Python track: environment (environment.yml) and one folder per week
 │   ├── README.md
@@ -187,6 +188,7 @@ E8069-Computational-Macro/
 │   ├── Week_9/          perturbation_and_klein.ipynb (in class, with gaps)
 │   ├── Week_10/         reiter_method.ipynb (in class, with gaps)
 │   ├── Week_11/         krusell_smith.ipynb (in class, with gaps)
+│   ├── Week_12/         neural_networks.ipynb (in class, with gaps)
 │   └── PS_1/            ps1_solution.ipynb: example solution to the coding part of problem set 1
 └── projects/            information on the final project (later in the semester)
 ```
@@ -228,6 +230,10 @@ On **Thursday, 12.11.2026, 10:15 to 11:45** we fill in `Week_10/reiter_method.ip
 ## Week 11
 
 On **Thursday, 19.11.2026, 10:15 to 11:45** we fill in `Week_11/krusell_smith.ipynb` (Julia or Python track): the code behind the session 11 slides, the algorithm of Krusell and Smith (1998) on the simplest version of their economy. Part 1 solves the economy with a representative agent globally, with the endogenous grid method on a grid for capital and the aggregate state, simulates it, and fits a log-linear law of motion to the simulated capital stock. Part 2 solves the household of Krusell and Smith: the household of weeks 5 to 8 with aggregate capital and the aggregate state as two more state variables, given a perceived law of motion. Part 3 simulates the cross section with Young's method, period by period. Part 4 is the loop: solve, simulate, regress, and update the law of motion until it stops moving. Part 5 tests the law of motion and shows why the mean of the wealth distribution is enough to forecast prices. Eight gaps, every part ends with numbers to compare with. Python: nothing new to install. Julia: one new package, `GLM`, which the first cell installs. The solution notebook is posted after the session.
+
+## Week 12
+
+On **Thursday, 26.11.2026** we fill in `Week_12/neural_networks.ipynb` (Julia or Python track): the code behind the session 12 slides, neural networks from a regression to the stochastic growth model. Part 1 fits a regression with a network: a linear regression is a network without a hidden layer, trained by stochastic gradient descent and compared with OLS, and one hidden layer makes the regression nonlinear. Parts 2 to 4 solve the growth model of week 9 with the Euler equation method of Maliar, Maliar and Winant (2021): the policy is a network that returns the savings rate, the loss is the Euler residual one period forward with two independent shocks, and the training states come from simulating a batch of economies along. With log utility and full depreciation the network is checked against the closed form. Part 5 solves the economy with risk aversion of two and partial depreciation and compares it with the linear solution of week 9. Eight gaps, each followed by a test cell that checks your function on a small example, and every part ends with numbers to compare. **New packages:** PyTorch (`torch`) and `tqdm` in Python, `Flux` and `ProgressMeter` in Julia. Pull the repository and run the first cell of the notebook before the session, the installation takes a few minutes. The solution notebook is posted after the session.
 
 ## Problem sets and the final project
 
