@@ -176,6 +176,7 @@ E8069-Computational-Macro/
 │   ├── Week_10/         reiter_method.ipynb (in class, with gaps)
 │   ├── Week_11/         krusell_smith.ipynb (in class, with gaps)
 │   ├── Week_12/         neural_networks.ipynb (in class, with gaps)
+│   ├── Week_13/         krusell_smith_network.ipynb (in class, with gaps)
 │   └── PS_1/            ps1_solution.ipynb: example solution to the coding part of problem set 1
 ├── Python/              Python track: environment (environment.yml) and one folder per week
 │   ├── README.md
@@ -189,6 +190,7 @@ E8069-Computational-Macro/
 │   ├── Week_10/         reiter_method.ipynb (in class, with gaps)
 │   ├── Week_11/         krusell_smith.ipynb (in class, with gaps)
 │   ├── Week_12/         neural_networks.ipynb (in class, with gaps)
+│   ├── Week_13/         krusell_smith_network.ipynb (in class, with gaps)
 │   └── PS_1/            ps1_solution.ipynb: example solution to the coding part of problem set 1
 └── projects/            information on the final project (later in the semester)
 ```
@@ -235,9 +237,13 @@ On **Thursday, 19.11.2026, 10:15 to 11:45** we fill in `Week_11/krusell_smith.ip
 
 On **Thursday, 26.11.2026** we fill in `Week_12/neural_networks.ipynb` (Julia or Python track): the code behind the session 12 slides, neural networks from a regression to the stochastic growth model. Part 1 fits a regression with a network: a linear regression is a network without a hidden layer, trained by stochastic gradient descent and compared with OLS, and one hidden layer makes the regression nonlinear. Parts 2 to 4 solve the growth model of week 9 with the Euler equation method of Maliar, Maliar and Winant (2021): the policy is a network that returns the savings rate, the loss is the Euler residual one period forward with two independent shocks, and the training states come from simulating a batch of economies along. With log utility and full depreciation the network is checked against the closed form. Part 5 solves the economy with risk aversion of two and partial depreciation and compares it with the linear solution of week 9. Eight gaps, each followed by a test cell that checks your function on a small example, and every part ends with numbers to compare. **New packages:** PyTorch (`torch`) and `tqdm` in Python, `Flux` and `ProgressMeter` in Julia. Pull the repository and run the first cell of the notebook before the session, the installation takes a few minutes. The solution notebook is posted after the session.
 
+## Week 13
+
+On **Thursday, 03.12.2026** we fill in `Week_13/krusell_smith_network.ipynb` (Julia or Python track): the code behind the session 13 slides, an economy with heterogeneous households and aggregate risk, solved with the method of Maliar, Maliar and Winant (2021). The notebook is the notebook of week 12 with a few changes, and its functions have the same names. Part 1 sets up the economy, a version of Krusell and Smith (1998) with continuous shocks to labor productivity and to TFP, and the network: four inputs (cash on hand and labor productivity of the household, aggregate capital, TFP) and two outputs, the savings rate of week 12 and a multiplier for the borrowing limit. Part 2 builds the loss: the Euler residual for two independent draws of the shocks, as in week 12, and the Fischer-Burmeister residual of the borrowing limit. Aggregate capital tomorrow is the mean of what the households of a simulated panel save, so there is no perceived law of motion. Part 3 trains on the panel, part 4 measures the accuracy with the Euler equation error and looks at aggregate capital, the distribution of capital, and the consumption function. Five gaps, followed by a test cell, and every part ends with numbers to compare. Nothing new to install. The training takes about five minutes. The solution notebook is posted after the session.
+
 ## Problem sets and the final project
 
-Problem sets are solved in teams of two and submitted through GitHub. There are three: PS 1 was due on Sunday, 27.09.2026, PS 2 was due on Tuesday, 20.10.2026, at 11:59, and PS 3 is due on Sunday, 22.11.2026, at 23:59. The midterm takes place in class on 28.10.2026, a mock exam is distributed on 21.10.2026. The final project (repository and write-up) is due on 13.12.2026 at 23:59, after the project presentations on Wednesday, 09.12. See the syllabus for details on grading and the AI policy.
+Problem sets are solved in teams of two and submitted through GitHub. There are three: PS 1 was due on Sunday, 27.09.2026, PS 2 was due on Tuesday, 20.10.2026, at 11:59, and PS 3 is due on Sunday, 22.11.2026, at 23:59. The midterm takes place in class on 28.10.2026, a mock exam is distributed on 21.10.2026. The final project (repository and write-up) is due on 20.12.2026 at 23:59, after the project presentations on Wednesday, 09.12. See the syllabus for details on grading and the AI policy.
 
 The example solution to the coding part of problem set 1 is in `PS_1/ps1_solution.ipynb` (Julia or Python track).
 
