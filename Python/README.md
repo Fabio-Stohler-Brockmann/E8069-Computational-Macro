@@ -223,3 +223,25 @@ update the environment with `conda env update -f environment.yml` from this
 folder, or let the first cell of the notebook install them into the running
 kernel. Do this before the
 session, the download is about 200 MB on Windows and macOS.
+
+## Week 13: heterogeneous households, solved with a neural network
+
+**In class, Thursday, 03.12.2026.**
+`Week_13/krusell_smith_network.ipynb` is the notebook of week 12 with a few
+changes, for the economy of Maliar, Maliar and Winant (2021): a version of
+Krusell and Smith (1998) with continuous shocks. The functions have the names
+of week 12. Part 1 sets up the economy (`steady_state`, `prices`) and the
+network (`make_network`, `policy`): four inputs, and two outputs, the savings
+rate and a multiplier for the borrowing limit. Part 2 builds the loss:
+`next_state` (aggregate capital tomorrow is the mean over the households of
+the panel), `euler_residual`, `fischer_burmeister`, `borrowing_residual`, and
+`loss_aio` with two independent draws of the shocks. Part 3 trains on a
+simulated panel (`solve_model`). Part 4 simulates with the trained network
+(`simulate`), measures the accuracy with the Euler equation error
+(`euler_error`), and looks at aggregate capital, the distribution of capital,
+and the consumption function. Five gaps, marked `___`, and a test cell that
+checks your functions on small examples. The training takes about five
+minutes, and a bar shows its progress.
+
+**Packages.** Nothing new: PyTorch and `tqdm` are in the environment since
+week 12.
